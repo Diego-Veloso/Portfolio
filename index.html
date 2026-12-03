@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diego Candido Veloso · Data &amp; BI Portfolio</title>
+<meta name="description" content="Portfolio of Diego Candido Veloso: business intelligence, data management and operations analytics projects in Canada and Brazil.">
+<!-- Link previews (LinkedIn, email, Slack) -->
+<meta property="og:title" content="Diego Candido Veloso · Data & BI Portfolio">
+<meta property="og:description" content="Dashboards, KPI systems and operations tools built for Scandinavian Building Services, Coca-Cola FEMSA and more.">
+<meta property="og:image" content="assets/sbs-great-circle.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f1b33'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' fill='%235eead4' text-anchor='middle'%3EDV%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{
+  --ink:#0f1b33; --ink-2:#3b4760; --muted:#6b7487; --paper:#f6f3ed; --card:#ffffff;
+  --line:#e4ded2; --accent:#0f766e; --accent-2:#14b8a6; --mint:#5eead4; --accent-soft:#e2f3f0;
+  --gold:#b7791f; --gold-soft:#fbf0dc;
+  --radius:16px; --max:1160px;
+  --shadow:0 1px 2px rgba(15,27,51,.06),0 12px 32px -12px rgba(15,27,51,.18);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:var(--accent)}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 28px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.12;letter-spacing:-.015em}
+
+/* ---------- nav ---------- */
+nav{position:sticky;top:0;z-index:30;background:rgba(15,27,51,.86);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.08)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
+nav .mark{display:flex;align-items:center;gap:10px;font-family:Fraunces,serif;font-weight:600;text-decoration:none;color:#fff;font-size:18px}
+nav .mark i{width:30px;height:30px;border-radius:8px;background:linear-gradient(135deg,var(--accent-2),var(--accent));display:grid;place-items:center;font-style:normal;font-size:13px;font-family:Inter;font-weight:700;color:#fff}
+nav ul{list-style:none;display:flex;gap:28px;align-items:center}
+nav ul a{color:#c7cede;text-decoration:none;font-size:15px;font-weight:500;transition:.15s}
+nav ul a:hover{color:#fff}
+nav ul a.cta{color:var(--ink);background:var(--mint);padding:8px 16px;border-radius:999px;font-weight:600}
+nav ul a.cta:hover{background:#fff}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;background:var(--ink);color:#fff;padding:96px 0 0}
+.hero::before{content:"";position:absolute;inset:0;background:
+  radial-gradient(700px 420px at 85% 20%,rgba(20,184,166,.28),transparent 70%),
+  radial-gradient(520px 360px at 5% 90%,rgba(94,234,212,.10),transparent 70%);pointer-events:none}
+.hero::after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1px);background-size:26px 26px;mask-image:linear-gradient(to bottom,#000 40%,transparent);pointer-events:none}
+.hero .wrap{position:relative;z-index:1}
+.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;text-transform:uppercase;letter-spacing:.14em;font-size:12.5px;font-weight:600;color:var(--mint);margin-bottom:22px}
+.eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 5px rgba(94,234,212,.18)}
+.hero h1{font-size:clamp(42px,5.6vw,70px);color:#fff}
+.hero h1 em{font-style:italic;color:var(--mint);font-weight:500}
+.hero .lede{font-size:19.5px;color:#c7cede;max-width:54ch;margin:24px 0 34px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:1.5px solid currentColor;transition:transform .15s,box-shadow .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.hero .btn{color:#fff;border-color:rgba(255,255,255,.35)}
+.hero .btn:hover{border-color:#fff}
+.hero .btn.primary{background:var(--mint);border-color:var(--mint);color:var(--ink);box-shadow:0 10px 30px -10px rgba(94,234,212,.6)}
+
+/* collage */
+.collage{position:relative;height:440px}
+.collage .shot{position:absolute;border-radius:12px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.08);background:#fff;transition:transform .4s}
+.collage .shot img{width:100%}
+.collage .s1{width:78%;top:8px;right:0;transform:rotate(2deg)}
+.collage .s2{width:66%;bottom:40px;left:0;transform:rotate(-3deg)}
+.collage .s3{width:24%;bottom:0;right:6%;border-radius:20px;background:#111;transform:rotate(4deg)}
+.collage:hover .s1{transform:rotate(1deg) translateY(-4px)}
+.collage:hover .s2{transform:rotate(-2deg) translateY(-4px)}
+.collage:hover .s3{transform:rotate(2deg) translateY(-6px)}
+
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:72px}
+.stat{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:var(--radius);padding:22px 22px 20px}
+.stat b{display:block;font-family:Fraunces,serif;font-size:36px;font-weight:600;color:#fff;line-height:1.1}
+.stat b small{font-size:20px;color:var(--mint)}
+.stat span{font-size:14px;color:#aab3c5;line-height:1.45;display:block;margin-top:6px}
+
+.worked{border-top:1px solid rgba(255,255,255,.1);margin-top:56px;padding:26px 0 30px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 34px}
+.worked small{text-transform:uppercase;letter-spacing:.14em;font-size:11.5px;font-weight:600;color:#8892a6}
+.worked span{font-weight:600;color:#dfe4ee;font-size:15.5px;letter-spacing:.01em}
+
+/* ---------- sections ---------- */
+section{padding:96px 0}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:44px}
+.kicker{display:block;text-transform:uppercase;letter-spacing:.14em;font-size:12.5px;font-weight:700;color:var(--accent);margin-bottom:10px}
+.section-head h2{font-size:clamp(32px,4.2vw,48px)}
+.section-head p{color:var(--muted);max-width:44ch;font-size:15px}
+
+/* about + skills */
+.about{display:grid;grid-template-columns:1.25fr 1fr;gap:64px;align-items:start}
+.about p{color:var(--ink-2);margin-bottom:16px;font-size:17.5px}
+.about p.big{font-family:Fraunces,serif;font-size:24px;line-height:1.35;color:var(--ink);margin-bottom:22px}
+.skills{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px;box-shadow:var(--shadow)}
+.skillgroup{margin-bottom:22px}
+.skillgroup:last-child{margin-bottom:0}
+.skillgroup small{display:block;text-transform:uppercase;letter-spacing:.12em;font-size:11.5px;font-weight:700;color:var(--muted);margin-bottom:9px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:#f4f1ea;border:1px solid var(--line);border-radius:999px;padding:5px 13px;font-size:14px;color:var(--ink-2);font-weight:500}
+.skillgroup.ai .chip{background:linear-gradient(135deg,#e2f3f0,#eef9f7);border-color:#bfe4dd;color:var(--accent)}
+.skillgroup.ai small::after{content:" · new";color:var(--accent-2)}
+
+/* timeline */
+.timeline{position:relative;display:grid;grid-template-columns:repeat(7,1fr);gap:12px;margin-top:72px;padding-top:30px}
+.timeline::before{content:"";position:absolute;top:7px;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--gold),var(--accent-2))}
+.tl{position:relative;text-decoration:none;color:inherit}
+.tl::before{content:"";position:absolute;top:-30px;left:0;width:16px;height:16px;border-radius:50%;background:var(--paper);border:3px solid var(--accent);transition:.15s}
+.tl.br::before{border-color:var(--gold)}
+.tl:hover::before{background:var(--accent);transform:scale(1.15)}
+.tl b{display:block;font-family:Fraunces,serif;font-size:22px;color:var(--ink)}
+.tl span{display:block;font-size:13.5px;color:var(--ink-2);line-height:1.4;margin-top:2px}
+.tl em{font-style:normal;font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+
+/* ---------- work ---------- */
+#work{background:linear-gradient(#efebe3,var(--paper) 280px)}
+.case{position:relative;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:48px;margin-bottom:32px;scroll-margin-top:84px;box-shadow:var(--shadow);overflow:hidden}
+.case::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--accent),var(--accent-2))}
+.case.br::before{background:linear-gradient(90deg,var(--gold),#e0a84f)}
+.case .num{position:absolute;top:22px;right:34px;font-family:Fraunces,serif;font-size:84px;font-weight:600;line-height:1;color:rgba(15,27,51,.05);pointer-events:none}
+.case-top{display:grid;grid-template-columns:1fr 1.15fr;gap:48px;align-items:start}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.tag{font-size:12.5px;font-weight:600;padding:4px 10px;border-radius:6px;background:var(--accent-soft);color:var(--accent)}
+.tag.plain{background:#f1ede5;color:var(--ink-2)}
+.tag.award{background:var(--gold-soft);color:var(--gold)}
+.case h3{font-size:clamp(25px,3vw,33px);margin-bottom:6px}
+.case .org{color:var(--muted);font-size:15px;margin-bottom:24px}
+.pps{display:grid;gap:16px}
+.pp small{display:block;text-transform:uppercase;letter-spacing:.12em;font-size:11.5px;font-weight:700;color:var(--accent);margin-bottom:3px}
+.pp p{color:var(--ink-2);font-size:16px}
+.result{background:var(--accent-soft);border-radius:12px;padding:14px 18px}
+.result p{color:var(--ink)}
+.result strong{color:var(--accent)}
+.shots{display:grid;gap:18px}
+figure{margin:0}
+figure button{all:unset;cursor:zoom-in;display:block;width:100%;box-sizing:border-box;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff;transition:transform .2s,box-shadow .2s;box-shadow:0 8px 24px -14px rgba(15,27,51,.35)}
+figure button.frame::before{content:"";display:block;height:24px;background:#f1efea radial-gradient(circle,#e5675a 4px,transparent 4.5px) 10px 50%/14px 14px no-repeat;border-bottom:1px solid var(--line);
+  background-image:radial-gradient(circle at 17px 12px,#ec6a5e 4px,transparent 4.5px),radial-gradient(circle at 33px 12px,#f4bf4f 4px,transparent 4.5px),radial-gradient(circle at 49px 12px,#61c554 4px,transparent 4.5px)}
+figure button:hover{transform:translateY(-3px);box-shadow:0 22px 40px -18px rgba(15,27,51,.4)}
+figure button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+figcaption{font-size:13px;color:var(--muted);margin-top:8px}
+
+/* WealthMe dark feature */
+.case.dark{background:linear-gradient(160deg,#0f1b33,#13284a 60%,#0e3b45);border-color:transparent;color:#fff}
+.case.dark .num{color:rgba(255,255,255,.06)}
+.case.dark h3{color:#fff}
+.case.dark .org,.case.dark figcaption{color:#9aa5bb}
+.case.dark .pp p{color:#cdd4e2}
+.case.dark .pp small{color:var(--mint)}
+.case.dark .tag{background:rgba(94,234,212,.14);color:var(--mint)}
+.case.dark .tag.plain{background:rgba(255,255,255,.08);color:#cdd4e2}
+.case.dark .result{background:rgba(94,234,212,.1)}
+.case.dark .result p{color:#fff}
+.case.dark .result strong{color:var(--mint)}
+.case.dark figure button{border-color:rgba(255,255,255,.1)}
+.phones{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.phones figure button{border-radius:22px;background:#000;border:3px solid #263247!important}
+.phones figure:nth-child(2){transform:translateY(-14px)}
+.phones figure:nth-child(5){transform:translateY(-14px)}
+
+/* wealthme extras */
+.wm-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 24px}
+.wm-stats div{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:12px 14px}
+.wm-stats b{display:block;font-family:Fraunces,serif;font-size:26px;color:var(--mint);line-height:1.1}
+.wm-stats span{font-size:12.5px;color:#aab3c5;line-height:1.35;display:block;margin-top:2px}
+.feat{list-style:none;margin-top:8px;display:grid;gap:7px}
+.feat li{position:relative;padding-left:20px;font-size:15px;color:#cdd4e2;line-height:1.5}
+.feat li::before{content:"";position:absolute;left:2px;top:.6em;width:8px;height:8px;border-radius:2px;background:var(--mint)}
+.feat b{color:#fff;font-weight:600}
+
+/* wealthme video */
+.wm-video{display:grid;grid-template-columns:minmax(0,250px) 1fr;gap:26px;align-items:center;margin-bottom:26px}
+.wm-video video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:26px;background:#0b1630;border:3px solid #263247;box-shadow:0 30px 60px -24px rgba(0,0,0,.7),0 0 0 8px rgba(94,234,212,.06),0 0 60px -10px rgba(20,184,166,.35)}
+.wm-video-copy small{display:block;text-transform:uppercase;letter-spacing:.12em;font-size:11.5px;font-weight:700;color:var(--mint);margin-bottom:6px}
+.wm-video-copy p{color:#cdd4e2;font-size:15.5px;margin-bottom:16px}
+.case.dark .btn.sound{color:#fff;border-color:rgba(255,255,255,.35);background:none;cursor:pointer;font-family:inherit}
+.case.dark .btn.sound:hover{border-color:var(--mint);color:var(--mint)}
+@media (max-width:560px){.wm-video{grid-template-columns:1fr;justify-items:center;text-align:center}.wm-video video{max-width:260px}}
+
+/* contact */
+.contact{position:relative;overflow:hidden;background:var(--ink);color:#fff;border-radius:28px;padding:64px;display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.contact::before{content:"";position:absolute;inset:0;background:radial-gradient(500px 300px at 100% 0,rgba(20,184,166,.35),transparent 70%);pointer-events:none}
+.contact > *{position:relative}
+.contact h2{font-size:clamp(34px,4.4vw,52px);color:#fff}
+.contact p{color:#c7cede;margin-top:12px}
+.contact .mail{display:inline-block;margin-top:18px;font-size:20px;font-weight:600;color:var(--mint);text-decoration:none;border-bottom:1px solid rgba(94,234,212,.4)}
+.contact .btn{color:#fff;border-color:rgba(255,255,255,.35)}
+.contact .btn.primary{background:var(--mint);border-color:var(--mint);color:var(--ink)}
+.contact .btns{justify-content:flex-end}
+footer{padding:36px 0 48px;color:var(--muted);font-size:14px;text-align:center}
+
+/* lightbox */
+dialog{border:0;padding:0;background:transparent;max-width:96vw;max-height:94vh;margin:auto}
+dialog::backdrop{background:rgba(10,16,30,.9)}
+dialog img{max-width:96vw;max-height:88vh;border-radius:8px;background:#fff}
+dialog p{color:#e6e9ef;text-align:center;font-size:14px;margin-top:10px}
+dialog .close{position:fixed;top:16px;right:20px;background:none;border:0;color:#fff;font-size:34px;cursor:pointer;line-height:1}
+
+/* reveal on scroll */
+.js .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.js .reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .reveal{opacity:1;transform:none;transition:none} html{scroll-behavior:auto}}
+
+@media (max-width:960px){
+  nav ul{gap:16px} nav ul li.hide-m{display:none}
+  .hero{padding-top:60px}
+  .hero-grid,.about,.case-top,.contact{grid-template-columns:1fr;gap:32px}
+  .collage{height:300px;max-width:520px}
+  .stats{grid-template-columns:1fr 1fr;margin-top:48px}
+  .timeline{grid-template-columns:1fr;gap:22px;padding:0 0 0 34px;margin-top:56px}
+  .timeline::before{top:0;bottom:0;left:7px;right:auto;width:2px;height:auto;background:linear-gradient(var(--gold),var(--accent-2))}
+  .tl::before{top:4px;left:-34px}
+  .case{padding:30px 22px} .case .num{font-size:56px;top:16px;right:18px}
+  .contact{padding:40px 26px} .contact .btns{justify-content:flex-start}
+  .section-head{flex-direction:column;align-items:start}
+  section{padding:72px 0}
+}
+@media (max-width:520px){ body{font-size:16px} .collage{height:230px} .stat b{font-size:28px} }
+
+/* ---------- print / PDF ---------- */
+.print-links{display:none}
+@media print{
+  @page{size:Letter;margin:14mm 14mm 16mm}
+  body{background:#fff;font-size:10.5pt;line-height:1.45}
+  nav,.collage,.timeline,.hero .btns,.no-print,dialog,footer,.case .num{display:none!important}
+  .js .reveal{opacity:1!important;transform:none!important}
+  .wrap{max-width:none;padding:0}
+  .hero{background:#fff;color:var(--ink);padding:0 0 6mm}
+  .hero::before,.hero::after{display:none}
+  .hero-grid{grid-template-columns:1fr}
+  .eyebrow{color:var(--accent)} .eyebrow::before{background:var(--accent);box-shadow:none}
+  .hero h1{font-size:30pt;color:var(--ink)} .hero h1 em{color:var(--accent)}
+  .hero .lede{font-size:12pt;margin:8pt 0 0;color:var(--ink-2);max-width:none}
+  .stats{grid-template-columns:repeat(4,1fr)!important;margin-top:8mm;gap:6pt}
+  .stat{padding:8pt 10pt;background:#fff;border-color:var(--line)} .stat b{font-size:18pt;color:var(--ink)} .stat span{font-size:8.5pt;color:var(--muted)}
+  .worked{margin-top:6mm;padding:8pt 0 0;border-color:var(--line);gap:4pt 14pt}
+  .worked span{color:var(--ink-2);font-size:9.5pt} .worked small{color:var(--muted)}
+  section{padding:0}
+  #about{padding-top:6mm}
+  .section-head{margin-bottom:5mm;flex-direction:row!important;align-items:end!important}
+  .section-head h2{font-size:18pt} .section-head p{display:none} .kicker{font-size:8pt;margin-bottom:2pt}
+  .about{grid-template-columns:1.3fr 1fr!important;gap:8mm!important}
+  .about p{font-size:9.8pt;margin-bottom:6pt} .about p.big{font-size:13pt;margin-bottom:8pt}
+  .skills{box-shadow:none;padding:10pt}
+  .chip{padding:2pt 7pt;font-size:8.5pt} .skillgroup{margin-bottom:7pt} .skillgroup small{font-size:7.5pt;margin-bottom:3pt}
+  #work{background:#fff;break-before:page}
+  .case,.case.dark{background:#fff;color:var(--ink);border:0;border-top:1px solid var(--line);border-radius:0;padding:5mm 0 0;margin:0 0 6mm;box-shadow:none}
+  .case::before{display:none}
+  .case.dark h3{color:var(--ink)} .case.dark .pp p{color:var(--ink-2)} .case.dark .pp small{color:var(--accent)}
+  .case.dark .org,.case.dark figcaption{color:var(--muted)}
+  .case.dark .tag{background:var(--accent-soft);color:var(--accent)} .case.dark .tag.plain{background:#f1ede5;color:var(--ink-2)}
+  .case.dark .result,.result{background:none;border-left:3px solid var(--accent);border-radius:0;padding:0 0 0 8pt}
+  .case.dark .result p{color:var(--ink)} .case.dark .result strong,.result strong{color:var(--ink)}
+  .case-top{grid-template-columns:1.2fr 1fr!important;gap:6mm!important}
+  .case h3{font-size:14pt!important} .case .org{margin-bottom:6pt;font-size:10pt}
+  .meta{margin-bottom:4pt} .tag{font-size:8pt;padding:2pt 6pt}
+  .pps{gap:4pt} .pp p{font-size:9.3pt;line-height:1.4} .pp small{font-size:7.5pt;margin-bottom:0}
+  .print-hide{display:none!important}
+  .wm-stats{margin-bottom:6pt;gap:5pt} .wm-stats div{background:#fff;border-color:var(--line);padding:4pt 7pt} .wm-stats b{color:var(--accent);font-size:13pt} .wm-stats span{color:var(--muted);font-size:7.5pt}
+  .feat{gap:1pt;margin-top:2pt} .feat li{font-size:9pt;color:var(--ink-2);line-height:1.35} .feat li::before{background:var(--accent)} .feat b{color:var(--ink)}
+  #wealthme .phones img{max-height:52mm} #wealthme figure .frame img{max-height:60mm}
+  figure button{box-shadow:none!important}
+  figure button.frame::before{display:none}
+  .shots img,.phones img{max-height:68mm;width:100%;object-fit:contain;object-position:top}
+  .phones figure{transform:none!important}
+  figcaption{font-size:8pt}
+  .case.page-break{break-before:page}
+  .contact{break-inside:avoid;background:#fff;color:var(--ink);border:1.5px solid var(--ink);padding:7mm;grid-template-columns:1fr;gap:3mm;margin-top:4mm}
+  .contact::before{display:none}
+  .contact h2{color:var(--ink);font-size:16pt} .contact p{color:var(--ink-2)}
+  .contact .mail{display:none} .contact .btns{display:none!important}
+  .print-links{display:block!important;font-size:10.5pt}
+  a{color:var(--ink);text-decoration:none}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="mark" href="#top"><i>DV</i>Diego Candido Veloso</a>
+    <ul>
+      <li class="hide-m"><a href="#about">About</a></li>
+      <li class="hide-m"><a href="#journey">Journey</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a class="cta" href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow">Business Intelligence · Data · Operations Analytics</p>
+        <h1>I turn messy operations into <em>clear decisions.</em></h1>
+        <p class="lede">Over 15 years, I've built the dashboards, KPI frameworks and management tools that companies in Canada and Brazil use to run their warehouses, freight networks and service operations.</p>
+        <div class="btns">
+          <a class="btn primary" href="#work">See my work ↓</a>
+          <!-- Put your resume in the assets folder with this exact file name -->
+          <a class="btn" href="assets/Diego-Veloso-Resume.pdf" download>Download resume</a>
+          <a class="btn" href="https://www.linkedin.com/in/diegoveloso" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+      <div class="collage" aria-hidden="true">
+        <div class="shot s1"><img src="assets/sbs-aio-report.jpg" alt=""></div>
+        <div class="shot s2"><img src="assets/sbs-great-circle.jpg" alt=""></div>
+        <div class="shot s3"><img src="assets/wm-home-dark.jpg" alt=""></div>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><b>$20M</b><span>monthly inventory value managed (AMPM / Ipiranga)</span></div>
+      <div class="stat"><b>33</b><span>distribution centres on one freight process (Coca-Cola FEMSA)</span></div>
+      <div class="stat"><b>15<small>+ yrs</small></b><span>building data tools, from 2010 to today</span></div>
+      <div class="stat"><b>3<small>rd place</small></b><span>Logistics Projects, Rapidão Cometa Awards 2011</span></div>
+    </div>
+
+    <div class="worked">
+      <small>Where I've worked</small>
+      <span>Scandinavian Building Services</span>
+      <span>Moore Flooring + Design</span>
+      <span>Coca-Cola FEMSA</span>
+      <span>AMPM / Ipiranga</span>
+      <span>Gazeta do Povo</span>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div><span class="kicker">About</span><h2>Data people can act on</h2></div>
+      <p>Based in Canada · open to BI, data and operations analyst roles</p>
+    </div>
+    <div class="about">
+      <div class="reveal">
+        <!-- Adjust this to your own voice and the role you're targeting -->
+        <p class="big">I find where people are making decisions without good information, and I build them a tool that fixes that.</p>
+        <p>I'm a data and business intelligence professional with a background in logistics and operations. My career started in Brazil, where I built freight, warehouse and delivery-tracking tools for companies like Coca-Cola FEMSA and AMPM / Ipiranga. In Canada, I've worked on inventory reporting at Moore Flooring + Design and on KPI and geospatial reporting at Scandinavian Building Services.</p>
+        <p>Usually what I build is a dashboard or a KPI framework. Sometimes it's a full management system, or a product of my own, like the WealthMe app. These days, I also use AI tools to speed up analysis, documentation and prototyping.</p>
+        <p>I work in English and Portuguese.</p>
+      </div>
+      <div class="skills reveal">
+        <div class="skillgroup"><small>BI &amp; analytics</small>
+          <div class="chips"><span class="chip">Power BI</span><span class="chip">Power Query</span><span class="chip">Geospatial analysis</span><span class="chip">KPI design</span></div></div>
+        <div class="skillgroup"><small>Tools &amp; automation</small>
+          <div class="chips"><span class="chip">Advanced Excel</span><span class="chip">VBA</span><span class="chip">SAP</span><span class="chip">Dashboard design</span></div></div>
+        <div class="skillgroup ai"><small>AI tools</small>
+          <div class="chips"><span class="chip">Claude</span><span class="chip">ChatGPT</span><span class="chip">NotebookLM</span></div></div>
+        <div class="skillgroup"><small>Domain</small>
+          <div class="chips"><span class="chip">Inventory &amp; warehouse</span><span class="chip">Freight &amp; logistics</span><span class="chip">Facility services</span><span class="chip">Personal finance</span></div></div>
+        <div class="skillgroup print-hide"><small>Product</small>
+          <div class="chips"><span class="chip">Web app development</span><span class="chip">Mobile app design</span><span class="chip">UX for data</span></div></div>
+      </div>
+    </div>
+
+    <div class="timeline reveal" id="journey" aria-label="Career journey">
+      <a class="tl br" href="#wealthme"><em>Brazil</em><b>2010</b><span>Personal finance tool in Excel</span></a>
+      <a class="tl br" href="#gazeta"><em>Brazil</em><b>2011</b><span>Gazeta do Povo · award-winning delivery tracking</span></a>
+      <a class="tl br" href="#ampm"><em>Brazil</em><b>2015</b><span>AMPM / Ipiranga · $20M inventory tool</span></a>
+      <a class="tl br" href="#ccf"><em>Brazil</em><b>2016</b><span>Coca-Cola FEMSA · freight across 33 DCs</span></a>
+      <a class="tl" href="#moore"><em>Canada</em><b>2020</b><span>Moore Flooring · warehouse dashboard</span></a>
+      <a class="tl" href="#sbs-data"><em>Canada</em><b>2022–23</b><span>Scandinavian Building Services · KPIs &amp; geospatial BI</span></a>
+      <a class="tl" href="#wealthme"><em>Canada</em><b>2024+</b><span>WealthMe · finance app, built &amp; launched</span></a>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div><span class="kicker">Selected work</span><h2>Seven tools, built for real decisions</h2></div>
+      <p>Click any screenshot to enlarge it. Client names and financial figures are blurred to protect confidential data.</p>
+    </div>
+
+    <!-- 1 -->
+    <article class="case reveal" id="sbs-bi">
+      <span class="num">01</span>
+      <div class="case-top">
+        <div>
+          <div class="meta"><span class="tag">Power BI</span><span class="tag">Geospatial</span><span class="tag plain">2023 · Canada</span></div>
+          <h3>Geospatial BI tools for field operations</h3>
+          <p class="org">Scandinavian Building Services · BI Management</p>
+          <div class="pps">
+            <div class="pp"><small>Problem</small><p>Managers covering client sites across Canada had no quick way to see which locations sat near each other, which made route planning and staff allocation slow and costly.</p></div>
+            <div class="pp"><small>What I built</small><p>I worked with BI analysts to build Power BI mapping tools. The <em>Zone Tracking</em> report lists every store within a chosen distance of an area manager and colour-codes it by distance band. A second report calculates great-circle (latitude/longitude) distances from any city the user selects.</p></div>
+            <!-- TODO: add a number if you have one (e.g., "cut travel planning time from X to Y") -->
+            <div class="pp result"><small>Result</small><p>The tools gave managers a visual basis for <strong>optimizing coverage strategy and reducing operational costs</strong>.</p></div>
+          </div>
+        </div>
+        <div class="shots">
+          <figure><button class="frame" data-full="assets/sbs-zone-tracking.jpg"><img src="assets/sbs-zone-tracking.jpg" alt="Power BI Zone Tracking report: map of Calgary with stores colour-coded by distance from the selected area manager" loading="lazy"></button><figcaption>Zone Tracking: stores near each area manager, banded by distance</figcaption></figure>
+          <figure><button class="frame" data-full="assets/sbs-great-circle.jpg"><img src="assets/sbs-great-circle.jpg" alt="Power BI great-circle distance report: map of southern Ontario with 115 points within 90 km of Toronto" loading="lazy"></button><figcaption>Great-circle distance by user selection: 115 points within 90 km of Toronto</figcaption></figure>
+        </div>
+      </div>
+    </article>
+
+    <!-- 2 -->
+    <article class="case reveal" id="sbs-data">
+      <span class="num">02</span>
+      <div class="case-top">
+        <div>
+          <div class="meta"><span class="tag">Power BI</span><span class="tag">KPI design</span><span class="tag plain">2022 · Canada</span></div>
+          <h3>The All-In-One (AIO) KPI report</h3>
+          <p class="org">Scandinavian Building Services · Data Management</p>
+          <div class="pps">
+            <div class="pp"><small>Problem</small><p>Operational performance data was spread across separate reports, so it was hard to judge quality, customer experience and production for a location at a glance.</p></div>
+            <div class="pp"><small>What I built</small><p>I reworked the existing reporting process, introduced new metrics and KPIs, and created the All-In-One report concept. It brings quality, customer experience, communication and production scores into one view, with drill-down from region to location and 13 months of trend history.</p></div>
+            <!-- TODO: add a number if you have one (e.g., number of locations or reports replaced) -->
+            <div class="pp result"><small>Result</small><p>One report for <strong>every level of management, from regional directors to account managers</strong>, built around results-driven insight.</p></div>
+          </div>
+        </div>
+        <div class="shots">
+          <figure><button class="frame" data-full="assets/sbs-aio-report.jpg"><img src="assets/sbs-aio-report.jpg" alt="Monthly AIO report in Power BI with KPI tiles for quality, customer experience and production, plus a 13-month trend line" loading="lazy"></button><figcaption>Monthly AIO report: KPI tiles with a 13-month trend</figcaption></figure>
+          <figure class="print-hide"><button class="frame" data-full="assets/sbs-kpi-summary.jpg"><img src="assets/sbs-kpi-summary.jpg" alt="Operations KPI summary table with conditional formatting against targets" loading="lazy"></button><figcaption>Operations KPI summary against targets (names anonymized)</figcaption></figure>
+        </div>
+      </div>
+    </article>
+
+    <!-- 3 -->
+    <article class="case dark page-break reveal" id="wealthme">
+      <span class="num">03</span>
+      <div class="case-top">
+        <div>
+          <div class="meta"><span class="tag">Product</span><span class="tag">Web app (PWA)</span><span class="tag">Personal finance</span><span class="tag plain">2024 – today</span></div>
+          <h3>WealthMe: a finance app I designed, built and launched</h3>
+          <p class="org">My own product · Concept, design, development and launch</p>
+          <div class="wm-stats">
+            <div><b>385</b><span>versions shipped</span></div>
+            <div><b>2</b><span>layouts: phone and desktop</span></div>
+            <div><b>100%</b><span>of data stays on the device</span></div>
+          </div>
+          <div class="pps">
+            <div class="pp"><small>Problem</small><p>Most budgeting apps show you where your money went. Few help you plan where it's going, across spending, income, investments and debt together, without sending your financial data to someone else's server.</p></div>
+            <div class="pp"><small>What I built</small><p>A complete installable web app built around the same planned-vs-actual logic I use in business reporting:</p>
+              <ul class="feat">
+                <li><b>Home dashboard</b> with balance, a daily cash-flow forecast and a spending breakdown</li>
+                <li><b>Budgets</b> suggested automatically from the last 12 months of spending</li>
+                <li><b>Insights</b>: trends, comparisons and savings rate generated from your entries</li>
+                <li><b>Money and Debts</b>: investment accounts, net worth and credit-card or loan tracking</li>
+                <li><b>Receipt scanning</b> that reads photos and PDFs on the phone itself (OCR)</li>
+                <li>Recurring entries, reminders, CSV import and export, password lock, and light and dark themes</li>
+              </ul></div>
+            <div class="pp"><small>Origins</small><p>WealthMe grew out of an Excel financial-management tool I built in 2010 and kept improving for over a decade.</p></div>
+            <!-- TODO: confirm this wording; add customer numbers if you want to share them -->
+            <div class="pp result"><small>Result</small><p>Launched as a <strong>paid product with license-key activation</strong>, and still actively developed (now on version 385).</p></div>
+          </div>
+        </div>
+        <div>
+          <div class="wm-video print-hide">
+            <video id="wmVideo" src="assets/wealthme-commercial.mp4" poster="assets/wealthme-commercial-poster.jpg" controls muted loop playsinline preload="metadata" aria-label="WealthMe 30-second commercial"></video>
+            <div class="wm-video-copy">
+              <small>Launch commercial · 30 s</small>
+              <p>WealthMe's launch commercial: a quick tour of Home, Activity, Debts, Budgets and Insights.</p>
+              <button type="button" class="btn sound" id="wmSound">🔊 Play with sound</button>
+            </div>
+          </div>
+          <figure><button class="frame" data-full="assets/wm-desktop-home.jpg"><img src="assets/wm-desktop-home.jpg" alt="WealthMe desktop dashboard with current balance, income and expense cards, daily cash-flow forecast and spending breakdown donut" loading="lazy"></button><figcaption>Desktop dashboard (sample data)</figcaption></figure>
+          <div class="phones" style="margin-top:22px">
+            <figure><button data-full="assets/wm-home-light.jpg"><img src="assets/wm-home-light.jpg" alt="WealthMe home screen in light mode" loading="lazy"></button></figure>
+            <figure><button data-full="assets/wm-insights.jpg"><img src="assets/wm-insights.jpg" alt="WealthMe Insights showing 12-month savings and savings rate" loading="lazy"></button></figure>
+            <figure><button data-full="assets/wm-money.jpg"><img src="assets/wm-money.jpg" alt="WealthMe Money page with net position, invested and capital" loading="lazy"></button></figure>
+            <figure class="print-hide"><button data-full="assets/wm-activity.jpg"><img src="assets/wm-activity.jpg" alt="WealthMe activity list of planned entries" loading="lazy"></button></figure>
+            <figure class="print-hide"><button data-full="assets/wm-debts.jpg"><img src="assets/wm-debts.jpg" alt="WealthMe Debts page with outstanding credit card balance" loading="lazy"></button></figure>
+            <figure class="print-hide"><button data-full="assets/wm-home-dark.jpg"><img src="assets/wm-home-dark.jpg" alt="WealthMe home screen in dark mode" loading="lazy"></button></figure>
+          </div>
+          <figcaption style="margin-top:10px">Phone screens in light and dark mode. All figures are sample data.</figcaption>
+          <!-- Optional: link to your store page, e.g. <a class="btn" href="https://buy.polar.sh/...">Get WealthMe</a> -->
+        </div>
+      </div>
+    </article>
+
+    <!-- 4 -->
+    <article class="case reveal" id="moore">
+      <span class="num">04</span>
+      <div class="case-top">
+        <div>
+          <div class="meta"><span class="tag">Excel</span><span class="tag">Inventory</span><span class="tag plain">2020 · Canada</span></div>
+          <h3>Warehouse and demand dashboard</h3>
+          <p class="org">Moore Flooring + Design · Warehouse Management</p>
+          <div class="pps">
+            <div class="pp"><small>Problem</small><p>The warehouse had no single view of customer demand or of how closely physical stock matched the system.</p></div>
+            <div class="pp"><small>What I built</small><p>I built a management spreadsheet and reporting process covering monthly clients and orders, business type, demand by city, and inventory value by material. It also includes a physical-vs-system accuracy tracker.</p></div>
+            <div class="pp result"><small>Result</small><p>Instant visibility into demand swings, and inventory accuracy <strong>up from 23.6% to 64.9%</strong> over three counts (Dec 2019 to Mar 2020).</p></div>
+          </div>
+        </div>
+        <div class="shots">
+          <figure><button class="frame" data-full="assets/moore-warehouse.jpg"><img src="assets/moore-warehouse.jpg" alt="Excel warehouse dashboard with client and order trends, demand map, inventory by material and accuracy trend" loading="lazy" style="max-height:520px;object-fit:cover;object-position:top;width:100%"></button><figcaption>Operational indicators dashboard (client names and revenue blurred)</figcaption></figure>
+        </div>
+      </div>
+    </article>
+
+    <!-- 5 -->
+    <article class="case br reveal" id="ccf">
+      <span class="num">05</span>
+      <div class="case-top">
+        <div>
+          <div class="meta"><span class="tag">Excel</span><span class="tag">SAP data</span><span class="tag">Logistics</span><span class="tag plain">2016 · Brazil</span></div>
+          <h3>Freight management across 33 distribution centres</h3>
+          <p class="org">Coca-Cola FEMSA · Freight Management</p>
+          <div class="pps">
+            <div class="pp"><small>Problem</small><p>Freight costs and transport errors were tracked differently across distribution centres, so budget and actual costs couldn't be compared on the same basis.</p></div>
+            <div class="pp"><small>What I built</small><p>I designed a freight management process with a reporting tool fed from SAP. It tracks budget vs. actual freight cost, cost by vehicle type, and transport and ordering errors by root cause.</p></div>
+            <div class="pp result"><small>Result</small><p>Rolled out across <strong>33 distribution centres</strong> and became the <strong>benchmark for the company's operations in Brazil</strong>.</p></div>
+          </div>
+        </div>
+        <div class="shots">
+          <figure><button class="frame" data-full="assets/ccf-freight-2.jpg"><img src="assets/ccf-freight-2.jpg" alt="Freight dashboard comparing budgeted and actual monthly freight cost and cost by vehicle type" loading="lazy"></button><figcaption>Budget vs. actual freight cost, and cost by vehicle type</figcaption></figure>
+          <figure class="print-hide"><button class="frame" data-full="assets/ccf-freight-1.jpg"><img src="assets/ccf-freight-1.jpg" alt="Transport error tracking with monthly error rate and errors by root cause" loading="lazy"></button><figcaption>Transport and ordering errors by root cause</figcaption></figure>
+        </div>
+      </div>
+    </article>
+
+    <!-- 6 -->
+    <article class="case br page-break reveal" id="ampm">
+      <span class="num">06</span>
+      <div class="case-top">
+        <div>
+          <div class="meta"><span class="tag">Excel</span><span class="tag">VBA</span><span class="tag">Inventory</span><span class="tag plain">2015 · Brazil</span></div>
+          <h3>Warehouse management system in Excel</h3>
+          <p class="org">AMPM / Ipiranga Supply · Warehouse Management</p>
+          <div class="pps">
+            <div class="pp"><small>Problem</small><p>The supply warehouse needed real-time, accurate stock control without a dedicated WMS.</p></div>
+            <div class="pp"><small>What I built</small><p>I built a full management tool with data-entry forms for stock movements, damages, counts and labels. It also has reports for picking, balances, shelf life and SKUs, plus financial indicators for inventory value.</p></div>
+            <div class="pp result"><small>Result</small><p>Real-time visibility and accuracy for every item, managing an average of <strong>$20 million in inventory each month</strong>.</p></div>
+          </div>
+        </div>
+        <div class="shots">
+          <figure><button class="frame" data-full="assets/ampm-menu.jpg"><img src="assets/ampm-menu.jpg" alt="Main menu of the warehouse tool with buttons for forms and reports" loading="lazy"></button><figcaption>Main menu: forms (entries, damages, counts, labels) and reports</figcaption></figure>
+          <figure class="print-hide"><button class="frame" data-full="assets/ampm-form.jpg"><img src="assets/ampm-form.jpg" alt="Stock entry form with item list, quantities, location and status" loading="lazy"></button><figcaption>Stock entry form</figcaption></figure>
+        </div>
+      </div>
+    </article>
+
+    <!-- 7 -->
+    <article class="case br reveal" id="gazeta">
+      <span class="num">07</span>
+      <div class="case-top">
+        <div>
+          <div class="meta"><span class="tag award">🏅 Award-winning</span><span class="tag">Excel</span><span class="tag">Logistics</span><span class="tag plain">2011 · Brazil</span></div>
+          <h3>Delivery route tracking</h3>
+          <p class="org">Gazeta do Povo · Delivery Tracking Project</p>
+          <div class="pps">
+            <div class="pp"><small>Problem</small><p>The newspaper had little visibility into whether delivery routes were being completed on time by each contractor.</p></div>
+            <div class="pp"><small>What I built</small><p>I built a tracking dashboard for each edition. It shows release and expected finish times, the share of routes tracked and late per contractor, first and last route times, and a monthly history of delays.</p></div>
+            <div class="pp result"><small>Result</small><p>Drove process improvement and helped win <strong>3rd place in the Logistics Projects category at the 2011 Rapidão Cometa Awards</strong>.</p></div>
+          </div>
+        </div>
+        <div class="shots">
+          <figure><button class="frame" data-full="assets/gazeta-tracking.jpg"><img src="assets/gazeta-tracking.jpg" alt="Delivery tracking dashboard with gauges for tracked and late routes per contractor and a monthly delay history" loading="lazy"></button><figcaption>Daily route tracking by contractor, with monthly delay history</figcaption></figure>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="contact" style="padding-top:24px">
+  <div class="wrap">
+    <div class="contact reveal">
+      <div>
+        <h2>Let's talk.</h2>
+        <p>I'm looking for BI, data and operations analytics roles. If your team needs clearer numbers, I'd like to hear from you.</p>
+        <a class="mail" href="mailto:diegoveloso89@gmail.com">diegoveloso89@gmail.com</a>
+        <!-- TODO: replace YOUR-USERNAME with your GitHub username (this line appears in the PDF version) -->
+        <p class="print-links">diegoveloso89@gmail.com · linkedin.com/in/diegoveloso · YOUR-USERNAME.github.io</p>
+      </div>
+      <div class="btns">
+        <a class="btn primary" href="mailto:diegoveloso89@gmail.com">Email me</a>
+        <a class="btn" href="https://www.linkedin.com/in/diegoveloso" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="assets/Diego-Veloso-Resume.pdf" download>Resume (PDF)</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>© <span id="yr">2026</span> Diego Candido Veloso · Screenshots shown with confidential details anonymized.</footer>
+
+<dialog id="lb" aria-label="Enlarged screenshot">
+  <button class="close" aria-label="Close">×</button>
+  <img alt="">
+  <p></p>
+</dialog>
+
+<script>
+  // Lightbox
+  const lb=document.getElementById('lb'), lbImg=lb.querySelector('img'), lbCap=lb.querySelector('p');
+  document.querySelectorAll('figure button[data-full]').forEach(b=>{
+    b.addEventListener('click',()=>{
+      const img=b.querySelector('img'), cap=b.parentElement.querySelector('figcaption');
+      lbImg.src=b.dataset.full; lbImg.alt=img.alt; lbCap.textContent=cap?cap.textContent:'';
+      lb.showModal();
+    });
+  });
+  lb.addEventListener('click',e=>{ if(e.target!==lbImg) lb.close(); });
+
+  // Reveal on scroll
+  const els=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    const io=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} }),{threshold:.08,rootMargin:'0px 0px -40px 0px'});
+    els.forEach(el=>io.observe(el));
+  } else els.forEach(el=>el.classList.add('in'));
+  window.addEventListener('beforeprint',()=>els.forEach(el=>el.classList.add('in')));
+
+  // WealthMe commercial: play muted while on screen, pause when scrolled away
+  const v=document.getElementById('wmVideo'), snd=document.getElementById('wmSound');
+  if(v){
+    const calm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if('IntersectionObserver' in window && !calm){
+      new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting) v.play().catch(()=>{}); else v.pause(); }),{threshold:.5}).observe(v);
+    }
+    snd.addEventListener('click',()=>{ v.muted=false; v.currentTime=0; v.play().catch(()=>{}); snd.textContent='🔊 Playing with sound'; });
+    v.addEventListener('volumechange',()=>{ snd.textContent = v.muted ? '🔊 Play with sound' : '🔊 Playing with sound'; });
+  }
+  document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
