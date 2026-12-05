@@ -1,4 +1,6 @@
-# Diego Candido Veloso · Portfolio
+# Diego Veloso · Portfolio
+
+**Current version: v4.** The full version history is at the top of `index.html`.
 
 Personal portfolio site: business intelligence, data management and operations analytics projects.
 
@@ -17,7 +19,6 @@ Your email (diegoveloso89@gmail.com) and LinkedIn (linkedin.com/in/diegoveloso) 
 | WealthMe **Result** | confirm the "paid product" wording; add customer numbers if you want to share them |
 | WealthMe store link (optional) | an HTML comment shows where to add a "Get WealthMe" button linking to your checkout page |
 
-Then add your resume to the `assets` folder as **`Diego-Veloso-Resume.pdf`** (use that exact name, or the download buttons won't work).
 
 ## 2. Publish on GitHub Pages (10 minutes, free)
 
@@ -42,20 +43,26 @@ Redo this every time you change the site.
 
 ## 4. Where to put the link
 
-- **Resume header:** next to your email and LinkedIn, e.g. `diegoveloso.github.io`
 - **LinkedIn:** Profile → *Add section* → *Featured* → *Add a link*. Also add it to the *Contact info* website field.
 - **Email signature**
-- **Applications:** when a form has a "Portfolio / Website" field, paste the link. When it only takes uploads, attach the PDF.
-- **Cover letters and messages:** link straight to the most relevant project. Every project has its own anchor:
+- **Proposals and client conversations:** link straight to the most relevant project. Every project has its own anchor:
   - `/#sbs-bi`: Geospatial BI tools (Power BI)
   - `/#sbs-data`: All-In-One KPI report
-  - `/#wealthme`: WealthMe app (great for product, analytics-engineering or tech roles)
+  - `/#wealthme`: WealthMe app and commercial
   - `/#moore`: Moore Flooring warehouse dashboard
   - `/#ccf`: Coca-Cola FEMSA freight management
   - `/#ampm`: AMPM / Ipiranga warehouse tool
   - `/#gazeta`: Gazeta do Povo delivery tracking (award)
 
-  Example: *"You can see a similar KPI framework I built here: diegoveloso.github.io/#sbs-data"*
+  Example: *"Here's a KPI framework I built for a national facility-services company: YOUR-USERNAME.github.io/#sbs-data"*
+
+## Versioning
+
+Each release is numbered (v1, v2, v3…). The current number appears in four places in `index.html`: the history comment at the top, `data-version` on the `<html>` tag, the `version` meta tag, and the footer. When you change anything, update all four and add a line to the history.
+
+## About the video
+
+`assets/wealthme-commercial.mp4` (8.5 MB) is the WealthMe commercial. It's under GitHub's 25 MB limit for browser uploads. On the site it plays muted when visitors scroll to it, and the "Play with sound" button turns the audio on. The PDF version can't play video, so the commercial doesn't appear there.
 
 ## 5. Confidentiality check before publishing
 

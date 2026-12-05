@@ -1,12 +1,46 @@
 <!DOCTYPE html>
-<html lang="en">
+<!--
+  ============================================================
+  Diego Veloso · Portfolio
+  Version: v4  (2026-12-04)
+  ============================================================
+  VERSION HISTORY  (newest first; add a new entry for every change)
+
+  v4  2026-12-04
+      - Name shortened to "Diego Veloso"; removed "DV" badge from the nav
+      - Repositioned from job-seeking to client-facing: new contact
+        section, "Get in touch" button, removed resume links
+      - Professional copy edit across the hero, About and all 7 projects
+      - Added this version history
+
+  v3  2026-12-03
+      - Added the 30-second WealthMe commercial (assets/wealthme-commercial.mp4)
+
+  v2  2026-12-03
+      - Visual redesign: dark hero with screenshot collage, career
+        timeline, numbered project cards, scroll animations
+      - WealthMe section rewritten from the real app, new sample-data
+        screenshots; added AI tools to skills; removed DAX
+      - Added email and LinkedIn; blurred client and employee names
+
+  v1  2026-12-03
+      - First version, converted from the PowerPoint portfolio deck
+
+  HOW TO RELEASE A NEW VERSION
+  1. Change "Version:" above, data-version on <html>, the "version"
+     meta tag, and the version in the footer
+  2. Add an entry at the top of the history list
+  ============================================================
+-->
+<html lang="en" data-version="v4">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Diego Candido Veloso · Data &amp; BI Portfolio</title>
-<meta name="description" content="Portfolio of Diego Candido Veloso: business intelligence, data management and operations analytics projects in Canada and Brazil.">
+<meta name="version" content="v4">
+<title>Diego Veloso · Data &amp; BI Portfolio</title>
+<meta name="description" content="Portfolio of Diego Veloso: business intelligence, data management and operations analytics projects in Canada and Brazil.">
 <!-- Link previews (LinkedIn, email, Slack) -->
-<meta property="og:title" content="Diego Candido Veloso · Data & BI Portfolio">
+<meta property="og:title" content="Diego Veloso · Data & BI Portfolio">
 <meta property="og:description" content="Dashboards, KPI systems and operations tools built for Scandinavian Building Services, Coca-Cola FEMSA and more.">
 <meta property="og:image" content="assets/sbs-great-circle.jpg">
 <meta property="og:type" content="website">
@@ -280,7 +314,7 @@ dialog .close{position:fixed;top:16px;right:20px;background:none;border:0;color:
 
 <nav>
   <div class="wrap">
-    <a class="mark" href="#top"><i>DV</i>Diego Candido Veloso</a>
+    <a class="mark" href="#top">Diego Veloso</a>
     <ul>
       <li class="hide-m"><a href="#about">About</a></li>
       <li class="hide-m"><a href="#journey">Journey</a></li>
@@ -295,12 +329,11 @@ dialog .close{position:fixed;top:16px;right:20px;background:none;border:0;color:
     <div class="hero-grid">
       <div>
         <p class="eyebrow">Business Intelligence · Data · Operations Analytics</p>
-        <h1>I turn messy operations into <em>clear decisions.</em></h1>
-        <p class="lede">Over 15 years, I've built the dashboards, KPI frameworks and management tools that companies in Canada and Brazil use to run their warehouses, freight networks and service operations.</p>
+        <h1>Turning complex operations into <em>clear decisions.</em></h1>
+        <p class="lede">For more than 15 years, I've designed the dashboards, KPI frameworks and management tools that organizations in Canada and Brazil rely on to run warehouses, freight networks and service operations.</p>
         <div class="btns">
           <a class="btn primary" href="#work">See my work ↓</a>
-          <!-- Put your resume in the assets folder with this exact file name -->
-          <a class="btn" href="assets/Diego-Veloso-Resume.pdf" download>Download resume</a>
+          <a class="btn" href="#contact">Get in touch</a>
           <a class="btn" href="https://www.linkedin.com/in/diegoveloso" target="_blank" rel="noopener">LinkedIn</a>
         </div>
       </div>
@@ -312,14 +345,14 @@ dialog .close{position:fixed;top:16px;right:20px;background:none;border:0;color:
     </div>
 
     <div class="stats">
-      <div class="stat"><b>$20M</b><span>monthly inventory value managed (AMPM / Ipiranga)</span></div>
-      <div class="stat"><b>33</b><span>distribution centres on one freight process (Coca-Cola FEMSA)</span></div>
-      <div class="stat"><b>15<small>+ yrs</small></b><span>building data tools, from 2010 to today</span></div>
-      <div class="stat"><b>3<small>rd place</small></b><span>Logistics Projects, Rapidão Cometa Awards 2011</span></div>
+      <div class="stat"><b>$20M</b><span>in monthly inventory under management (AMPM / Ipiranga)</span></div>
+      <div class="stat"><b>33</b><span>distribution centres on one freight standard (Coca-Cola FEMSA)</span></div>
+      <div class="stat"><b>15<small>+ yrs</small></b><span>designing BI and operations tools</span></div>
+      <div class="stat"><b>3<small>rd place</small></b><span>Logistics Projects, Rapidão Cometa Awards (2011)</span></div>
     </div>
 
     <div class="worked">
-      <small>Where I've worked</small>
+      <small>Selected experience</small>
       <span>Scandinavian Building Services</span>
       <span>Moore Flooring + Design</span>
       <span>Coca-Cola FEMSA</span>
@@ -332,16 +365,14 @@ dialog .close{position:fixed;top:16px;right:20px;background:none;border:0;color:
 <section id="about">
   <div class="wrap">
     <div class="section-head reveal">
-      <div><span class="kicker">About</span><h2>Data people can act on</h2></div>
-      <p>Based in Canada · open to BI, data and operations analyst roles</p>
+      <div><span class="kicker">About</span><h2>Data that drives action</h2></div>
+      <p>Based in Canada · Working in English and Portuguese</p>
     </div>
     <div class="about">
       <div class="reveal">
-        <!-- Adjust this to your own voice and the role you're targeting -->
-        <p class="big">I find where people are making decisions without good information, and I build them a tool that fixes that.</p>
-        <p>I'm a data and business intelligence professional with a background in logistics and operations. My career started in Brazil, where I built freight, warehouse and delivery-tracking tools for companies like Coca-Cola FEMSA and AMPM / Ipiranga. In Canada, I've worked on inventory reporting at Moore Flooring + Design and on KPI and geospatial reporting at Scandinavian Building Services.</p>
-        <p>Usually what I build is a dashboard or a KPI framework. Sometimes it's a full management system, or a product of my own, like the WealthMe app. These days, I also use AI tools to speed up analysis, documentation and prototyping.</p>
-        <p>I work in English and Portuguese.</p>
+        <p class="big">I look for the decisions being made without reliable information, then build the tools that close the gap.</p>
+        <p>I'm a business intelligence and data professional with deep roots in logistics and operations. I began my career in Brazil, building freight, warehouse and delivery-tracking systems for organizations including Coca-Cola FEMSA and AMPM / Ipiranga. In Canada, I've led inventory reporting at Moore Flooring + Design and KPI and geospatial reporting at Scandinavian Building Services.</p>
+        <p>My work ranges from executive dashboards and KPI frameworks to complete management systems, as well as products of my own, such as the WealthMe app. I also use AI tools throughout my workflow to accelerate analysis, documentation and prototyping.</p>
       </div>
       <div class="skills reveal">
         <div class="skillgroup"><small>BI &amp; analytics</small>
@@ -372,8 +403,8 @@ dialog .close{position:fixed;top:16px;right:20px;background:none;border:0;color:
 <section id="work">
   <div class="wrap">
     <div class="section-head reveal">
-      <div><span class="kicker">Selected work</span><h2>Seven tools, built for real decisions</h2></div>
-      <p>Click any screenshot to enlarge it. Client names and financial figures are blurred to protect confidential data.</p>
+      <div><span class="kicker">Selected work</span><h2>Seven projects, built for real decisions</h2></div>
+      <p>Select any screenshot to enlarge it. Client names, personal names and financial figures have been anonymized.</p>
     </div>
 
     <!-- 1 -->
@@ -385,10 +416,10 @@ dialog .close{position:fixed;top:16px;right:20px;background:none;border:0;color:
           <h3>Geospatial BI tools for field operations</h3>
           <p class="org">Scandinavian Building Services · BI Management</p>
           <div class="pps">
-            <div class="pp"><small>Problem</small><p>Managers covering client sites across Canada had no quick way to see which locations sat near each other, which made route planning and staff allocation slow and costly.</p></div>
-            <div class="pp"><small>What I built</small><p>I worked with BI analysts to build Power BI mapping tools. The <em>Zone Tracking</em> report lists every store within a chosen distance of an area manager and colour-codes it by distance band. A second report calculates great-circle (latitude/longitude) distances from any city the user selects.</p></div>
+            <div class="pp"><small>Problem</small><p>Managers responsible for client sites across Canada had no quick way to see which locations were close together, making route planning and staff allocation slow and costly.</p></div>
+            <div class="pp"><small>What I built</small><p>In partnership with the BI team, I developed a set of Power BI mapping tools. The <em>Zone Tracking</em> report shows every site within a set radius of each area manager, colour-coded by distance band. A companion report calculates great-circle distances from any city the user selects.</p></div>
             <!-- TODO: add a number if you have one (e.g., "cut travel planning time from X to Y") -->
-            <div class="pp result"><small>Result</small><p>The tools gave managers a visual basis for <strong>optimizing coverage strategy and reducing operational costs</strong>.</p></div>
+            <div class="pp result"><small>Result</small><p>Managers gained a clear, visual basis for <strong>optimizing site coverage and reducing operating costs</strong>.</p></div>
           </div>
         </div>
         <div class="shots">
@@ -407,10 +438,10 @@ dialog .close{position:fixed;top:16px;right:20px;background:none;border:0;color:
           <h3>The All-In-One (AIO) KPI report</h3>
           <p class="org">Scandinavian Building Services · Data Management</p>
           <div class="pps">
-            <div class="pp"><small>Problem</small><p>Operational performance data was spread across separate reports, so it was hard to judge quality, customer experience and production for a location at a glance.</p></div>
-            <div class="pp"><small>What I built</small><p>I reworked the existing reporting process, introduced new metrics and KPIs, and created the All-In-One report concept. It brings quality, customer experience, communication and production scores into one view, with drill-down from region to location and 13 months of trend history.</p></div>
+            <div class="pp"><small>Problem</small><p>Performance data was scattered across separate reports, making it difficult to assess quality, customer experience and production for any location at a glance.</p></div>
+            <div class="pp"><small>What I built</small><p>I redesigned the reporting process, introduced new metrics and KPIs, and created the All-In-One report. It consolidates quality, customer experience, communication and production scores into a single view, with drill-down from region to location and a 13-month trend.</p></div>
             <!-- TODO: add a number if you have one (e.g., number of locations or reports replaced) -->
-            <div class="pp result"><small>Result</small><p>One report for <strong>every level of management, from regional directors to account managers</strong>, built around results-driven insight.</p></div>
+            <div class="pp result"><small>Result</small><p>A <strong>single source of truth for every level of management</strong>, from regional directors to account managers.</p></div>
           </div>
         </div>
         <div class="shots">
@@ -427,26 +458,26 @@ dialog .close{position:fixed;top:16px;right:20px;background:none;border:0;color:
         <div>
           <div class="meta"><span class="tag">Product</span><span class="tag">Web app (PWA)</span><span class="tag">Personal finance</span><span class="tag plain">2024 – today</span></div>
           <h3>WealthMe: a finance app I designed, built and launched</h3>
-          <p class="org">My own product · Concept, design, development and launch</p>
+          <p class="org">Independent product · Founder, designer and developer</p>
           <div class="wm-stats">
-            <div><b>385</b><span>versions shipped</span></div>
-            <div><b>2</b><span>layouts: phone and desktop</span></div>
-            <div><b>100%</b><span>of data stays on the device</span></div>
+            <div><b>385</b><span>releases shipped</span></div>
+            <div><b>PWA</b><span>installable on phone and desktop</span></div>
+            <div><b>100%</b><span>on-device data, no server required</span></div>
           </div>
           <div class="pps">
-            <div class="pp"><small>Problem</small><p>Most budgeting apps show you where your money went. Few help you plan where it's going, across spending, income, investments and debt together, without sending your financial data to someone else's server.</p></div>
-            <div class="pp"><small>What I built</small><p>A complete installable web app built around the same planned-vs-actual logic I use in business reporting:</p>
+            <div class="pp"><small>Problem</small><p>Most budgeting apps show where your money went. Few help you plan where it's going across spending, income, investments and debt, and fewer still do it without sending your financial data to a third-party server.</p></div>
+            <div class="pp"><small>What I built</small><p>A complete, installable web app built on the same planned-vs-actual logic I apply in business reporting:</p>
               <ul class="feat">
                 <li><b>Home dashboard</b> with balance, a daily cash-flow forecast and a spending breakdown</li>
                 <li><b>Budgets</b> suggested automatically from the last 12 months of spending</li>
                 <li><b>Insights</b>: trends, comparisons and savings rate generated from your entries</li>
                 <li><b>Money and Debts</b>: investment accounts, net worth and credit-card or loan tracking</li>
                 <li><b>Receipt scanning</b> that reads photos and PDFs on the phone itself (OCR)</li>
-                <li>Recurring entries, reminders, CSV import and export, password lock, and light and dark themes</li>
+                <li>Recurring entries, reminders, CSV import and export, passcode lock, and light and dark themes</li>
               </ul></div>
-            <div class="pp"><small>Origins</small><p>WealthMe grew out of an Excel financial-management tool I built in 2010 and kept improving for over a decade.</p></div>
+            <div class="pp"><small>Origins</small><p>WealthMe evolved from an Excel financial-planning tool I first built in 2010 and refined for more than a decade.</p></div>
             <!-- TODO: confirm this wording; add customer numbers if you want to share them -->
-            <div class="pp result"><small>Result</small><p>Launched as a <strong>paid product with license-key activation</strong>, and still actively developed (now on version 385).</p></div>
+            <div class="pp result"><small>Result</small><p>Launched as a <strong>commercial product with license-key activation</strong> and in active development, now on version 385.</p></div>
           </div>
         </div>
         <div>
@@ -454,7 +485,7 @@ dialog .close{position:fixed;top:16px;right:20px;background:none;border:0;color:
             <video id="wmVideo" src="assets/wealthme-commercial.mp4" poster="assets/wealthme-commercial-poster.jpg" controls muted loop playsinline preload="metadata" aria-label="WealthMe 30-second commercial"></video>
             <div class="wm-video-copy">
               <small>Launch commercial · 30 s</small>
-              <p>WealthMe's launch commercial: a quick tour of Home, Activity, Debts, Budgets and Insights.</p>
+              <p>A 30-second tour of the app's core features: Home, Activity, Debts, Budgets and Insights.</p>
               <button type="button" class="btn sound" id="wmSound">🔊 Play with sound</button>
             </div>
           </div>
@@ -467,7 +498,7 @@ dialog .close{position:fixed;top:16px;right:20px;background:none;border:0;color:
             <figure class="print-hide"><button data-full="assets/wm-debts.jpg"><img src="assets/wm-debts.jpg" alt="WealthMe Debts page with outstanding credit card balance" loading="lazy"></button></figure>
             <figure class="print-hide"><button data-full="assets/wm-home-dark.jpg"><img src="assets/wm-home-dark.jpg" alt="WealthMe home screen in dark mode" loading="lazy"></button></figure>
           </div>
-          <figcaption style="margin-top:10px">Phone screens in light and dark mode. All figures are sample data.</figcaption>
+          <figcaption style="margin-top:10px">Mobile screens in light and dark mode. All figures are sample data.</figcaption>
           <!-- Optional: link to your store page, e.g. <a class="btn" href="https://buy.polar.sh/...">Get WealthMe</a> -->
         </div>
       </div>
@@ -482,9 +513,9 @@ dialog .close{position:fixed;top:16px;right:20px;background:none;border:0;color:
           <h3>Warehouse and demand dashboard</h3>
           <p class="org">Moore Flooring + Design · Warehouse Management</p>
           <div class="pps">
-            <div class="pp"><small>Problem</small><p>The warehouse had no single view of customer demand or of how closely physical stock matched the system.</p></div>
-            <div class="pp"><small>What I built</small><p>I built a management spreadsheet and reporting process covering monthly clients and orders, business type, demand by city, and inventory value by material. It also includes a physical-vs-system accuracy tracker.</p></div>
-            <div class="pp result"><small>Result</small><p>Instant visibility into demand swings, and inventory accuracy <strong>up from 23.6% to 64.9%</strong> over three counts (Dec 2019 to Mar 2020).</p></div>
+            <div class="pp"><small>Problem</small><p>The warehouse lacked a single view of customer demand and of how closely physical stock matched system records.</p></div>
+            <div class="pp"><small>What I built</small><p>I built a management dashboard and reporting process covering monthly clients and orders, business type, demand by city and inventory value by material, along with a physical-vs-system accuracy tracker.</p></div>
+            <div class="pp result"><small>Result</small><p>Clear visibility into demand trends, and inventory accuracy <strong>improved from 23.6% to 64.9%</strong> across three cycle counts (Dec 2019 to Mar 2020).</p></div>
           </div>
         </div>
         <div class="shots">
@@ -502,9 +533,9 @@ dialog .close{position:fixed;top:16px;right:20px;background:none;border:0;color:
           <h3>Freight management across 33 distribution centres</h3>
           <p class="org">Coca-Cola FEMSA · Freight Management</p>
           <div class="pps">
-            <div class="pp"><small>Problem</small><p>Freight costs and transport errors were tracked differently across distribution centres, so budget and actual costs couldn't be compared on the same basis.</p></div>
-            <div class="pp"><small>What I built</small><p>I designed a freight management process with a reporting tool fed from SAP. It tracks budget vs. actual freight cost, cost by vehicle type, and transport and ordering errors by root cause.</p></div>
-            <div class="pp result"><small>Result</small><p>Rolled out across <strong>33 distribution centres</strong> and became the <strong>benchmark for the company's operations in Brazil</strong>.</p></div>
+            <div class="pp"><small>Problem</small><p>Each distribution centre tracked freight costs and transport errors differently, so budget and actual costs couldn't be compared on a consistent basis.</p></div>
+            <div class="pp"><small>What I built</small><p>I designed a standardized freight management process and an SAP-fed reporting tool tracking budget vs. actual freight cost, cost by vehicle type, and transport and ordering errors by root cause.</p></div>
+            <div class="pp result"><small>Result</small><p>Adopted across <strong>33 distribution centres</strong>, becoming the <strong>benchmark for the company's operations in Brazil</strong>.</p></div>
           </div>
         </div>
         <div class="shots">
@@ -523,9 +554,9 @@ dialog .close{position:fixed;top:16px;right:20px;background:none;border:0;color:
           <h3>Warehouse management system in Excel</h3>
           <p class="org">AMPM / Ipiranga Supply · Warehouse Management</p>
           <div class="pps">
-            <div class="pp"><small>Problem</small><p>The supply warehouse needed real-time, accurate stock control without a dedicated WMS.</p></div>
-            <div class="pp"><small>What I built</small><p>I built a full management tool with data-entry forms for stock movements, damages, counts and labels. It also has reports for picking, balances, shelf life and SKUs, plus financial indicators for inventory value.</p></div>
-            <div class="pp result"><small>Result</small><p>Real-time visibility and accuracy for every item, managing an average of <strong>$20 million in inventory each month</strong>.</p></div>
+            <div class="pp"><small>Problem</small><p>The supply warehouse needed accurate, real-time stock control without investing in a dedicated warehouse management system (WMS).</p></div>
+            <div class="pp"><small>What I built</small><p>I developed a complete management tool in Excel and VBA, with data-entry forms for stock movements, damages, counts and labels; reports for picking, balances, shelf life and SKUs; and financial indicators for inventory value.</p></div>
+            <div class="pp result"><small>Result</small><p>Real-time, item-level accuracy for a warehouse holding an average of <strong>$20 million in inventory each month</strong>.</p></div>
           </div>
         </div>
         <div class="shots">
@@ -544,9 +575,9 @@ dialog .close{position:fixed;top:16px;right:20px;background:none;border:0;color:
           <h3>Delivery route tracking</h3>
           <p class="org">Gazeta do Povo · Delivery Tracking Project</p>
           <div class="pps">
-            <div class="pp"><small>Problem</small><p>The newspaper had little visibility into whether delivery routes were being completed on time by each contractor.</p></div>
-            <div class="pp"><small>What I built</small><p>I built a tracking dashboard for each edition. It shows release and expected finish times, the share of routes tracked and late per contractor, first and last route times, and a monthly history of delays.</p></div>
-            <div class="pp result"><small>Result</small><p>Drove process improvement and helped win <strong>3rd place in the Logistics Projects category at the 2011 Rapidão Cometa Awards</strong>.</p></div>
+            <div class="pp"><small>Problem</small><p>The newspaper had limited visibility into whether each delivery contractor was completing routes on time.</p></div>
+            <div class="pp"><small>What I built</small><p>I built a per-edition tracking dashboard showing release and expected completion times, tracked and late routes by contractor, first and last route times, and a monthly delay history.</p></div>
+            <div class="pp result"><small>Result</small><p>Drove process improvement and earned <strong>3rd place in the Logistics Projects category at the 2011 Rapidão Cometa Awards</strong>.</p></div>
           </div>
         </div>
         <div class="shots">
@@ -561,22 +592,21 @@ dialog .close{position:fixed;top:16px;right:20px;background:none;border:0;color:
   <div class="wrap">
     <div class="contact reveal">
       <div>
-        <h2>Let's talk.</h2>
-        <p>I'm looking for BI, data and operations analytics roles. If your team needs clearer numbers, I'd like to hear from you.</p>
+        <h2>Let's build something clear.</h2>
+        <p>Whether you need a dashboard your leadership team will actually use, a KPI framework, or a custom tool for your operation, I'd be glad to talk through the challenge.</p>
         <a class="mail" href="mailto:diegoveloso89@gmail.com">diegoveloso89@gmail.com</a>
         <!-- TODO: replace YOUR-USERNAME with your GitHub username (this line appears in the PDF version) -->
         <p class="print-links">diegoveloso89@gmail.com · linkedin.com/in/diegoveloso · YOUR-USERNAME.github.io</p>
       </div>
       <div class="btns">
-        <a class="btn primary" href="mailto:diegoveloso89@gmail.com">Email me</a>
+        <a class="btn primary" href="mailto:diegoveloso89@gmail.com">Start a conversation</a>
         <a class="btn" href="https://www.linkedin.com/in/diegoveloso" target="_blank" rel="noopener">LinkedIn</a>
-        <a class="btn" href="assets/Diego-Veloso-Resume.pdf" download>Resume (PDF)</a>
       </div>
     </div>
   </div>
 </section>
 
-<footer>© <span id="yr">2026</span> Diego Candido Veloso · Screenshots shown with confidential details anonymized.</footer>
+<footer>© <span id="yr">2026</span> Diego Veloso · Confidential details in all screenshots have been anonymized. · <span class="ver">v4</span></footer>
 
 <dialog id="lb" aria-label="Enlarged screenshot">
   <button class="close" aria-label="Close">×</button>
